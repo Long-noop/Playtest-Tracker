@@ -1,5 +1,5 @@
 // Generated from sw.template.js by build_sw.py — edit the template, not sw.js.
-const VERSION = '67a3d45c83';
+const VERSION = 'a35407942d';
 const CACHE = 'nisso-' + VERSION;
 const FONT_CACHE = 'nisso-fonts';
 const FILES = [
@@ -182,7 +182,49 @@ const FILES = [
 "audio_qa/q_101.mp3",
 "audio_qa/q_102.mp3",
 "audio_qa/q_103.mp3",
-"audio_qa/q_104.mp3"
+"audio_qa/q_104.mp3",
+"audio_qa/s_001.mp3",
+"audio_qa/s_002.mp3",
+"audio_qa/s_003.mp3",
+"audio_qa/s_006.mp3",
+"audio_qa/s_007.mp3",
+"audio_qa/s_008.mp3",
+"audio_qa/s_009.mp3",
+"audio_qa/s_010.mp3",
+"audio_qa/s_011.mp3",
+"audio_qa/s_012.mp3",
+"audio_qa/s_013.mp3",
+"audio_qa/s_014.mp3",
+"audio_qa/s_016.mp3",
+"audio_qa/s_017.mp3",
+"audio_qa/s_018.mp3",
+"audio_qa/s_019.mp3",
+"audio_qa/s_020.mp3",
+"audio_qa/s_021.mp3",
+"audio_qa/s_023.mp3",
+"audio_qa/s_024.mp3",
+"audio_qa/s_025.mp3",
+"audio_qa/s_028.mp3",
+"audio_qa/s_031.mp3",
+"audio_qa/s_033.mp3",
+"audio_qa/s_034.mp3",
+"audio_qa/s_035.mp3",
+"audio_qa/s_037.mp3",
+"audio_qa/s_038.mp3",
+"audio_qa/s_039.mp3",
+"audio_qa/s_040.mp3",
+"audio_qa/s_041.mp3",
+"audio_qa/s_044.mp3",
+"audio_qa/s_054.mp3",
+"audio_qa/s_057.mp3",
+"audio_qa/s_060.mp3",
+"audio_qa/s_061.mp3",
+"audio_qa/s_071.mp3",
+"audio_qa/s_081.mp3",
+"audio_qa/s_092.mp3",
+"audio_qa/s_097.mp3",
+"audio_qa/s_101.mp3",
+"audio_qa/s_104.mp3"
 ];
 
 self.addEventListener('install', e => {
