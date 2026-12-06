@@ -1,5 +1,5 @@
 // Generated from sw.template.js by build_sw.py — edit the template, not sw.js.
-const VERSION = 'c8af2e2f21';
+const VERSION = '72909ce654';
 const CACHE = 'nisso-' + VERSION;
 const FONT_CACHE = 'nisso-fonts';
 const FILES = [
